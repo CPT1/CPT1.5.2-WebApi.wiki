@@ -11,8 +11,6 @@
 
 ###Request  
 
-Content-Type:"application/Json; charset=utf-8"  
-
 空
 
 ###Response
